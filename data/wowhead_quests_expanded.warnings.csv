@@ -1,0 +1,13 @@
+source_label,source_url,warning
+dragonflight_all,https://www.wowhead.com/quests/dragonflight,Wowhead Listview seems truncated; use narrower filters.
+dragonflight_req_1_10,https://www.wowhead.com/quests/dragonflight/min-req-level:1/max-req-level:10,Wowhead Listview seems truncated; use narrower filters.
+all_quests_req_1_10,https://www.wowhead.com/quests/min-req-level:1/max-req-level:10,Wowhead Listview seems truncated; use narrower filters.
+all_quests_req_11_20,https://www.wowhead.com/quests/min-req-level:11/max-req-level:20,Wowhead Listview seems truncated; use narrower filters.
+all_quests_req_21_30,https://www.wowhead.com/quests/min-req-level:21/max-req-level:30,Wowhead Listview seems truncated; use narrower filters.
+all_quests_req_31_40,https://www.wowhead.com/quests/min-req-level:31/max-req-level:40,Wowhead Listview seems truncated; use narrower filters.
+all_quests_req_41_50,https://www.wowhead.com/quests/min-req-level:41/max-req-level:50,Wowhead Listview seems truncated; use narrower filters.
+all_quests_req_51_60,https://www.wowhead.com/quests/min-req-level:51/max-req-level:60,Wowhead Listview seems truncated; use narrower filters.
+all_quests_req_61_70,https://www.wowhead.com/quests/min-req-level:61/max-req-level:70,Wowhead Listview seems truncated; use narrower filters.
+midnight_80_90_both_user_filter,https://www.wowhead.com/quests/min-level:80/max-level:90/min-req-level:80/side:3,Wowhead Listview seems truncated; use narrower filters.
+midnight_all,https://www.wowhead.com/quests/midnight,Wowhead Listview seems truncated; use narrower filters.
+midnight_req_80,https://www.wowhead.com/quests/min-level:80/max-level:90/min-req-level:80/max-req-level:80/side:3,Wowhead Listview seems truncated; use narrower filters.

@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+
+# Git internals
+.git/
+
+# Addons / external downloaded files
+FollowTheArrow/
+FollowTheArrow.zip
+*.zip
+
+# Images from addons
+*.tga
+
+# Databases
+*.sqlite
+*.db
+
+# Raw HTML / snapshots / downloads
+data/wowhead_snapshots_expanded/
+data/follow_the_arrow_downloads/
+
+# Intermediate old outputs
+data/optimization_results/
+data/optimization_results_80_90/
+data/optimization_results_80_90_speedrun/
+data/optimization_results_80_90_v2/
+data/scenario_results/
+data/scenario_results_v2/
+data/scenario_dataset_results/
+data/final_route_results/
+data/final_route_pools/
+
+# Optional old / intermediate files
+data/activities_midnight_8h.csv
+data/items_combined_for_optimization.csv
+data/level_segment_report.csv
+data/level_segment_report.json
+data/level_segment_report_v2.csv
+data/level_segment_report_v2.json
